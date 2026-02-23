@@ -24,7 +24,7 @@ def create_gui():
     
     target_width = 500
     target_height = 300
-    image_path = r"C:\Users\karti\OneDrive\Desktop\MiniProject\img.gif" #replace with path in your system
+    image_path = r"C:\Users\yatha\OneDrive\Desktop\project\attendance-automation-face-detection-python\img.gif"
     resized_image = resize_image(image_path, target_width, target_height)
     # Function to handle button click for capturing student images
     def capture_images():
